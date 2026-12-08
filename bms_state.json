@@ -1,49 +1,33 @@
 {
   "shows": {
-    "PRHN|259087|20261217|EXECUTIVE": {
+    "PRHN|259351|20261220|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:00 AM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
-    "PRHN|259085|20261217|EXECUTIVE": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:15 AM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
-    "PRHN|259854|20261217|EXECUTIVE": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "10:55 AM",
-      "date": "20261217",
-      "cat": "EXECUTIVE",
-      "price": "295.00",
-      "status": "0"
-    },
-    "PRHN|259348|20261218|EXECUTIVE": {
-      "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:00 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "1"
     },
-    "PRHN|260071|20261218|EXECUTIVE": {
+    "PRHN|260074|20261220|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:10 AM",
-      "date": "20261218",
+      "date": "20261220",
       "cat": "EXECUTIVE",
       "price": "295.00",
-      "status": "3"
+      "status": "2"
     },
     "PRHN|260076|20261221|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "08:10 AM",
       "date": "20261221",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260077|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261222",
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
@@ -55,7 +39,7 @@
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
-    "20261222": "AVAILABLE",
-    "20261223": "BOOKABLE"
+    "20261222": "BOOKABLE",
+    "20261223": "AVAILABLE"
   }
 }
