@@ -1,17 +1,33 @@
 {
   "shows": {
-    "PRHN|260079|20261223|EXECUTIVE": {
+    "PRHN|260395|20261222|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
-      "time": "08:10 AM",
-      "date": "20261223",
+      "time": "08:00 AM",
+      "date": "20261222",
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
     },
-    "PRHN|260359|20261223|EXECUTIVE": {
+    "PRHN|260077|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "08:10 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260396|20261222|EXECUTIVE": {
+      "venue": "Prasads Multiplex: Hyderabad",
+      "time": "11:00 AM",
+      "date": "20261222",
+      "cat": "EXECUTIVE",
+      "price": "295.00",
+      "status": "3"
+    },
+    "PRHN|260349|20261222|EXECUTIVE": {
       "venue": "Prasads Multiplex: Hyderabad",
       "time": "11:10 AM",
-      "date": "20261223",
+      "date": "20261222",
       "cat": "EXECUTIVE",
       "price": "295.00",
       "status": "3"
@@ -22,8 +38,8 @@
     "20261219": "AVAILABLE",
     "20261220": "AVAILABLE",
     "20261221": "AVAILABLE",
-    "20261222": "AVAILABLE",
-    "20261223": "BOOKABLE",
+    "20261222": "BOOKABLE",
+    "20261223": "AVAILABLE",
     "20261224": "NOT_OPEN"
   }
 }
